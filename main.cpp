@@ -33,16 +33,32 @@ void divisor_count() {
     (void)count;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int still_delta();
-extern "C" void silver_ripple();
-extern "C" void vivid_harbor();
+extern "C" void placid_thicket();
+extern "C" void bright_marble();
 
 int main() {
     sum_pair();
     is_even();
     fibonacci_step();
     divisor_count();
-    silver_ripple();
-    vivid_harbor();
+    collect_triples();
+    text_length();
+    placid_thicket();
+    bright_marble();
     return still_delta();
 }
